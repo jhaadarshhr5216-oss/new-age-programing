@@ -10,7 +10,7 @@ open System.Reflection
 [<assembly: System.Reflection.AssemblyCompanyAttribute("FSharpLab")>]
 [<assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")>]
 [<assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")>]
-[<assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")>]
+[<assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2080230f837b1bb0ab3511326067b93895e0d5a4")>]
 [<assembly: System.Reflection.AssemblyProductAttribute("FSharpLab")>]
 [<assembly: System.Reflection.AssemblyTitleAttribute("FSharpLab")>]
 [<assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")>]
