@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "M3K+vtkKhRw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Adarsh\\OneDrive\\Desktop\\go\\FSharpLab\\FSharpLab.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Adarsh\\.nuget\\packages\\fsharp.core\\11.0.101\\fsharp.core.11.0.101.nupkg.sha512"
+  ],
+  "logs": []
+}
